@@ -13,8 +13,7 @@ Much of my professional work lives in private repositories under confidentiality
 
 | Project | Description |
 | --- | --- |
-| [Iaso](https://github.com/unkletayo/iaso) | An autonomous software repair agent that reproduces bugs, generates patches and verifies fixes within isolated execution environments. |
-| [NG Address](https://github.com/unkletayo/ng-address) | Developer infrastructure for Nigerian addresses, with address normalization, postcode resolution, typed schemas and reusable SDKs. |
+| [Iaso](https://github.com/unkletayo/iaso) | An autonomous software repair agent that reproduces bugs, generates patches and verifies fixes within isolated execution environments. 
 | [Job Discovery Engine](https://github.com/unkletayo/job-app-server) | A backend system for automated job discovery, data normalization, deduplication and explainable candidate matching. |
 | [Panda Interpreter](https://github.com/unkletayo/panda-interpreter) | A programming language interpreter written in Go, exploring lexical analysis, parsing and abstract syntax trees. |
 
